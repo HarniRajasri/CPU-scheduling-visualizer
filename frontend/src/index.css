@@ -1,0 +1,224 @@
+/* =====================
+   Global Styles
+   ===================== */
+
+:root {
+  --primary: #3a8bff;
+  --primary-hover: #5ea2ff;
+  --accent: #00e0c6;
+  --danger: #ff4d6d;
+
+  --bg-dark: #0f172a;
+  --bg-gradient: linear-gradient(145deg, #0f172a, #1e293b);
+  --bg-card: rgba(30, 41, 59, 0.85);
+  --text-light: #e2e8f0;
+  --text-muted: #94a3b8;
+  --border: #334155;
+  --shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  background: var(--bg-gradient);
+  color: var(--text-light);
+  font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* =====================
+   Container
+   ===================== */
+
+#root {
+  width: 90%;
+  max-width: 1000px;
+  background: var(--bg-card);
+  padding: 2rem 3rem;
+  margin: 3rem auto;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+}
+
+/* =====================
+   Typography
+   ===================== */
+
+h1 {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgba(58, 139, 255, 0.4);
+}
+
+h2, h3 {
+  color: var(--accent);
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+p {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* =====================
+   Dropdown & Inputs
+   ===================== */
+
+select,
+input[type="number"] {
+  background-color: rgba(15, 23, 42, 0.8);
+  color: var(--text-light);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+select:focus,
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+
+/* =====================
+   Buttons
+   ===================== */
+
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 6px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px; /* spacing between icon and text */
+}
+
+/* Add Button */
+button.add {
+  background: linear-gradient(90deg, #3a8bff, #1d4ed8);
+  color: #e0e7ff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Run Scheduling Button */
+button.run {
+  background: linear-gradient(90deg, #2563eb, #1e40af); /* darker gradient */
+  color: #e0e7ff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Remove Button */
+button.run {
+  background: linear-gradient(90deg, #2563eb, #1e40af);
+  color: #e0e7ff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.remove:hover {
+  background-color: #ff6f87;
+}
+
+/* Icons inside buttons */
+button svg {
+  fill: currentColor; /* makes icons follow text color */
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
+}
+
+/* Hover and focus states */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px var(--primary);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--accent);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* =====================
+   Tables
+   ===================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+th {
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  color: white;
+  padding: 12px;
+  font-size: 1rem;
+}
+
+td {
+  background-color: rgba(15, 23, 42, 0.8);
+  text-align: center;
+  padding: 10px;
+  border: 1px solid var(--border);
+  color: var(--text-light);
+  transition: background 0.3s ease;
+}
+
+tr:hover td {
+  background-color: rgba(51, 65, 85, 0.7);
+}
+
+/* =====================
+   Responsive
+   ===================== */
+
+@media (max-width: 768px) {
+  #root {
+    padding: 1.2rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  button {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
+
